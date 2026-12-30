@@ -1,0 +1,71 @@
+# Visual Studio / C++ (MFC) 忽略规则
+
+# 用户特定文件
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vcxproj.user
+
+# 构建输出目录
+[Dd]ebug/
+[Rr]elease/
+[Dd]ebugPublic/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+[Bb]in/
+[Oo]bj/
+.vs/
+ipch/
+
+# 编译中间产物
+*.obj
+*.tlog
+*.recipe
+*.ilk
+*.idb
+*.pch
+*.pdb
+*.exe
+*.dll
+*.lib
+*.exp
+*.res
+*.tlb
+*.tlh
+*.tli
+*.bsc
+*.sbr
+*.ncb
+*.log
+*.lastbuildstate
+*.unsuccessfulbuild
+
+# Visual Studio 缓存 / 数据库
+*.aps
+*.sdf
+*.opensdf
+*.opendb
+*.VC.db
+*.VC.opendb
+*.ipch
+*.cachefile
+*.pidb
+*.svd
+*.dbmdl
+*.pds
+*.psess
+*.vsp
+*.vspx
+*.sap
+
+# 升级与备份文件
+UpgradeLog*.htm
+UpgradeLog*.XML
+*.sln.old
+*.bak
+*~
